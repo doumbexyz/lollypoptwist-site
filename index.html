@@ -225,7 +225,27 @@ a{color:#C2126A}a:hover{color:#8E0D4E}
 </div>
 </section>
 <script>
-document.getElementById('lt-form').addEventListener('submit',function(){try{gtag('event','generate_lead',{form:'rappel',profil:document.getElementById('f-type').value})}catch(e){}});
+(function(){
+var f=document.getElementById('lt-form');
+f.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(f._honey && f._honey.value) return;
+  var data={};
+  new FormData(f).forEach(function(v,k){ if(k!=='_next' && k!=='_honey') data[k]=v; });
+  data._captcha='false';
+  try{ gtag('event','generate_lead',{form:'rappel',profil:data.Profil||''}); }catch(e){}
+  try{
+    var g=new URLSearchParams();
+    var map={Nom:'713018037',Entreprise:'119387496',Telephone:'1963587451',email:'713428466',Profil:'1555899860',Creneau:'116209532',Message:'1314715661'};
+    Object.keys(map).forEach(function(k){ g.append('entry.'+map[k], data[k]||''); });
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSfQ044LYyVTmoVfWQkj28-5w0TDNCTsl6Kf6HGFwYnbxnYhjg/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:g});
+  }catch(e){}
+  try{
+    fetch('https://formsubmit.co/ajax/contact@lollypoptwist.com',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+  }catch(e){}
+  f.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:24px 8px"><div style="font-size:44px">🎉</div><h3 style="margin:10px 0 8px;font-size:26px;font-weight:800">Merci, c\'est bien reçu !</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#45404F">Nous vous rappelons dans la journée.<br>Une question en attendant ? <a href="mailto:contact@lollypoptwist.com" style="color:#1C1A22;font-weight:700">contact@lollypoptwist.com</a></p></div>';
+});
+})();
 </script>
 
 <footer style="background: #1C1A22; color: #D9D5E0">
