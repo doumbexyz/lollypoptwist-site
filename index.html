@@ -184,17 +184,49 @@ a{color:#C2126A}a:hover{color:#8E0D4E}
 
 <section id="contact" style="background: #FFF0F7; border-top: 2px solid #1C1A22">
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 7vw, 96px) 20px; display: flex; flex-wrap: wrap; gap: clamp(28px, 4vw, 56px)">
-<div style="flex: 1 1 340px; min-width: 0">
-<h2 style="margin: 0 0 16px; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; font-weight: 800">Parlons de votre point de vente.</h2>
-<p style="margin: 0 0 24px; font-size: 17px; line-height: 1.6; color: #45404F">Conditions revendeurs, démonstration ou projet de licence : écrivez-nous, nous vous répondons rapidement.</p>
-<p style="margin: 0; font-size: 18px; line-height: 1.8"><a href="mailto:contact@lollypoptwist.com" style="font-weight:700">contact@lollypoptwist.com</a></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<span style="display:inline-block;background:#FFE11A;border:2px solid #1C1A22;border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px;margin-bottom:16px">📞 Rappel dans la journée</span>
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; font-weight: 800">Soyez rappelé dans la journée.</h2>
+<p style="margin: 0 0 20px; font-size: 17px; line-height: 1.6; color: #45404F">Laissez vos coordonnées : nous vous rappelons dans la journée pour vous présenter Lollypop Twist, les conditions revendeurs ou un projet de marque blanche.</p>
+<ul style="margin:0 0 24px;padding:0;list-style:none;font-size:16px;line-height:2">
+<li>✅ Sans engagement</li>
+<li>✅ Échantillon et démonstration sur demande</li>
+<li>✅ Fabricants, grossistes, enseignes, tabacs-confiseries</li>
+</ul>
+<p style="margin: 0; font-size: 16px; color:#45404F">Vous préférez écrire ? <a href="mailto:contact@lollypoptwist.com" style="font-weight:700;color:#1C1A22">contact@lollypoptwist.com</a></p>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; display:flex; flex-direction:column; gap:14px; justify-content:center">
-<a href="mailto:contact@lollypoptwist.com?subject=Demande%20professionnelle%20Lollypop%20Twist" style="display:block; text-align:center; background:#E6197E; color:#FFFFFF; text-decoration:none; padding:18px; border-radius:10px; font-weight:700; font-size:17px">Écrire à contact@lollypoptwist.com</a>
-<p style="margin:0; font-size:14px; color:#6B6577; text-align:center">Précisez si vous êtes fabricant, grossiste, enseigne ou revendeur : nous vous proposons une démonstration de 15 minutes.</p>
-</div>
+<form id="lt-form" action="https://formsubmit.co/contact@lollypoptwist.com" method="POST" style="flex: 1 1 440px; min-width: 0; background:#fff; border:2px solid #1C1A22; border-radius:16px; padding:clamp(20px,3vw,32px); box-shadow:6px 6px 0 #1C1A22; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px">
+<input type="hidden" name="_subject" value="Nouvelle demande de rappel - lollypoptwist.com">
+<input type="hidden" name="_next" value="https://lollypoptwist.com/merci.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div><label for="f-nom" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">Nom et prénom *</label><input id="f-nom" name="Nom" required autocomplete="name" style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22"></div>
+<div><label for="f-ent" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">Entreprise *</label><input id="f-ent" name="Entreprise" required autocomplete="organization" style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22"></div>
+<div><label for="f-tel" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">Téléphone *</label><input id="f-tel" name="Telephone" type="tel" required autocomplete="tel" style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22"></div>
+<div><label for="f-mail" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">E-mail *</label><input id="f-mail" name="email" type="email" required autocomplete="email" style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22"></div>
+<div><label for="f-type" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">Vous êtes *</label><select id="f-type" name="Profil" required style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22">
+<option value="">Choisir…</option>
+<option>Tabac-presse / confiserie</option>
+<option>Grossiste / distributeur</option>
+<option>Grande distribution (GMS)</option>
+<option>Fabricant de sucettes / confiseur</option>
+<option>Autre</option>
+</select></div>
+<div><label for="f-cr" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">Meilleur moment pour vous rappeler</label><select id="f-cr" name="Creneau" style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22">
+<option>Dès que possible</option>
+<option>Matin (9h-12h)</option>
+<option>Midi (12h-14h)</option>
+<option>Après-midi (14h-18h)</option>
+</select></div>
+<div style="grid-column:1/-1"><label for="f-msg" style="display:block;font-weight:700;font-size:14px;margin:0 0 6px">Votre projet (facultatif)</label><textarea id="f-msg" name="Message" rows="3" placeholder="Nombre de points de vente, quantités, marque blanche…" style="width:100%;box-sizing:border-box;padding:14px 14px;border:2px solid #1C1A22;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1C1A22;resize:vertical"></textarea></div>
+<label style="grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#45404F;line-height:1.5"><input type="checkbox" required style="margin-top:3px;width:18px;height:18px;flex:none"> J'accepte que Lollypop Twist utilise ces informations pour me recontacter au sujet de ma demande.</label>
+<button type="submit" style="grid-column:1/-1;background:#E6197E;color:#fff;border:2px solid #1C1A22;border-radius:10px;padding:18px;font:inherit;font-weight:800;font-size:18px;cursor:pointer">Être rappelé dans la journée →</button>
+</form>
 </div>
 </section>
+<script>
+document.getElementById('lt-form').addEventListener('submit',function(){try{gtag('event','generate_lead',{form:'rappel',profil:document.getElementById('f-type').value})}catch(e){}});
+</script>
 
 <footer style="background: #1C1A22; color: #D9D5E0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 14px">
